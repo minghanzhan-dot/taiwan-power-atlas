@@ -3,8 +3,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '4,14,24,34,44,54 * * * *'
 permissions:
   contents: read
   pages: write
@@ -22,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - run: node refresh-pages.mjs
+      - run: mkdir -p _site && cp index.html regions.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
