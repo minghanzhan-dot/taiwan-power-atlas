@@ -22,7 +22,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: |
           mkdir -p _site/reports
-          cp index.html regions.json _site/
+          cp index.html regions.json replay-three.bundle.js _site/
           cp reports/*.csv _site/reports/
       - uses: actions/upload-pages-artifact@v3
         with:
