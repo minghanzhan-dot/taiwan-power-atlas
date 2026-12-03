@@ -37,6 +37,14 @@
 .fc-legend .fc-gen::before { border-color:#bd722e; border-top-style:dashed; }
 .fc-chart { display:block; width:100%; height:auto; max-height:280px; cursor:crosshair; }
 .fc-chart text { font:11px var(--mono); fill:#526d63; }
+.fc-comparison { margin:20px 0 0; }
+.fc-compare :is(th,td):first-child { text-align:left; }
+.fc-models { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; }
+.fc-models button { padding:7px 13px; border:1px solid #9db6aa; border-radius:6px; background:#fff; color:#295a4e; font:inherit; font-weight:600; cursor:pointer; }
+.fc-models button[aria-pressed="true"] { background:#225f51; color:white; border-color:#225f51; }
+.fc-models button:focus-visible { outline:3px solid #bc7927; outline-offset:2px; }
+.fc-guide dt { font-weight:650; color:#274c41; margin-top:13px; }
+.fc-guide dd { margin:3px 0 12px; color:#455c53; font-size:.91rem; }
 .fc-hour-control,.fc-mix-head { margin:8px 0 4px; font-size:.9rem; }
 .fc-hour-control select,.fc-mix-head select { padding:5px 8px; border:1px solid #acbdb3; border-radius:5px; background:white; }
 .fc-readout { color:#2d5549; font-variant-numeric:tabular-nums; }
@@ -690,7 +698,7 @@ window.ATLAS_PROGRESS = (() => {
   };
 })();
 </script>
-<script>window.ATLAS_SNAPSHOT = {"time":"20261202T231000","regions":{"中部":[957.1,844.3],"北部":[930.5,922.5],"南部":[807.4,893.7],"東部":[6.4,40.9]}};
+<script>window.ATLAS_SNAPSHOT = {"time":"20261203T093000","regions":{"中部":[842.1,836.5],"北部":[1010.7,1096.5],"南部":[1180.2,1080.3],"東部":[20.8,40.5]}};
 </script>
 <script>"use strict";
 const AtlasMap = (() => {
@@ -1823,31 +1831,35 @@ window.AtlasReports = (() => {
   return {show};
 })();
 </script>
-<script>window.ATLAS_FORECAST_SEED={"version":1,"target":"2026-12-03","issuedAt":"2026-12-02T23:19","officialPeak":33400,"officialChecked":"2026-12-02T23:19","weather":true,"weatherChecked":"2026-12-02T23:19","calendar":true,"workday":true,"fuels":["gas","coal","solar","wind","hydro","cogen","storage","other"],"hours":[{"load":25712,"generation":25803,"mix":[15444,7517,0,1196,330,708,415,193]},{"load":24928,"generation":25198,"mix":[15189,7494,0,1180,313,595,237,190]},{"load":24291,"generation":24812,"mix":[14990,7412,0,1231,294,591,106,188]},{"load":23930,"generation":24681,"mix":[14851,7376,0,1353,276,593,44,188]},{"load":23770,"generation":24722,"mix":[14913,7316,0,1422,267,608,8,188]},{"load":23956,"generation":24907,"mix":[14948,7273,1,1536,260,696,5,188]},{"load":24495,"generation":25405,"mix":[15059,7242,78,1687,252,892,5,190]},{"load":25748,"generation":26592,"mix":[15093,7287,1055,1804,242,912,9,190]},{"load":28915,"generation":29420,"mix":[15689,7412,3043,1778,258,972,80,188]},{"load":30616,"generation":31125,"mix":[15081,7397,5286,1869,275,973,59,185]},{"load":31483,"generation":32669,"mix":[14741,7288,6930,2225,291,976,37,181]},{"load":32777,"generation":33546,"mix":[14787,7143,7586,2695,288,843,27,177]},{"load":31764,"generation":33451,"mix":[14652,7224,7525,2794,283,796,3,174]},{"load":32992,"generation":33916,"mix":[15525,7326,6877,2845,293,851,24,175]},{"load":33142,"generation":33591,"mix":[16117,7472,5485,2954,312,1011,65,175]},{"load":32952,"generation":33068,"mix":[16822,7612,3530,3093,382,1026,427,176]},{"load":32507,"generation":32533,"mix":[17579,7775,1295,3147,481,1020,1049,187]},{"load":31756,"generation":31773,"mix":[17686,7801,167,3206,507,1013,1196,197]},{"load":31389,"generation":31390,"mix":[17707,7767,0,2982,512,1023,1192,207]},{"load":30718,"generation":30723,"mix":[17764,7646,0,2629,487,976,1004,217]},{"load":30128,"generation":30141,"mix":[17918,7714,0,2014,465,972,826,232]},{"load":29439,"generation":29453,"mix":[17640,7728,0,1699,433,979,747,227]},{"load":28369,"generation":28391,"mix":[17024,7701,0,1452,387,972,636,219]},{"load":27018,"generation":27043,"mix":[16176,7623,0,1211,364,958,504,207]}],"history":{"days":48,"from":"2026-10-09","to":"2026-12-01"},"backtest":{"days":25,"hours":600,"start":"2026-11-04","end":"2026-12-01","load":{"mae":1004,"mape":3.7},"generation":{"mae":1012,"mape":3.6}},"issuedScore":null};
+<script>window.ATLAS_FORECAST_SEED={"version":1,"target":"2026-12-04","issuedAt":"2026-12-03T09:37","officialPeak":33700,"officialChecked":"2026-12-03T09:37","weather":true,"weatherChecked":"2026-12-03T09:37","calendar":true,"workday":true,"fuels":["gas","coal","solar","wind","hydro","cogen","storage","other"],"hours":[{"load":26452,"generation":26545,"mix":[16102,7736,0,989,353,754,415,196]},{"load":25631,"generation":25894,"mix":[15881,7715,0,906,335,639,225,193]},{"load":24974,"generation":25513,"mix":[15727,7642,0,910,316,637,89,192]},{"load":24594,"generation":25355,"mix":[15603,7620,0,969,293,640,38,192]},{"load":24433,"generation":25392,"mix":[15642,7560,0,1044,283,660,11,192]},{"load":24625,"generation":25613,"mix":[15763,7542,1,1065,276,767,6,193]},{"load":25159,"generation":26118,"mix":[15939,7550,74,1109,271,976,5,194]},{"load":26437,"generation":27352,"mix":[16065,7687,1049,1075,262,1009,9,196]},{"load":29694,"generation":30254,"mix":[16728,7850,3007,1033,286,1082,72,196]},{"load":31483,"generation":32093,"mix":[16223,7835,5250,1135,303,1095,59,193]},{"load":32409,"generation":33509,"mix":[16000,7719,6901,1260,312,1091,35,191]},{"load":33368,"generation":34247,"mix":[16132,7539,7562,1549,305,945,24,191]},{"load":32151,"generation":33899,"mix":[15896,7578,7577,1478,288,889,3,190]},{"load":33304,"generation":34237,"mix":[16752,7643,6923,1479,289,931,30,190]},{"load":33450,"generation":33866,"mix":[17546,7846,5506,1284,305,1091,95,193]},{"load":33244,"generation":33356,"mix":[18418,8004,3538,1271,372,1111,446,196]},{"load":32853,"generation":32879,"mix":[19312,8175,1275,1252,477,1102,1082,204]},{"load":32186,"generation":32202,"mix":[19432,8192,166,1336,506,1094,1263,213]},{"load":31924,"generation":31925,"mix":[19377,8173,0,1220,527,1117,1290,221]},{"load":31306,"generation":31311,"mix":[19223,8016,0,1167,508,1066,1098,233]},{"load":30780,"generation":30795,"mix":[19062,7982,0,1087,485,1056,879,244]},{"load":30099,"generation":30117,"mix":[18612,7952,0,1026,439,1057,794,237]},{"load":29033,"generation":29056,"mix":[17875,7900,0,947,391,1051,664,228]},{"load":27640,"generation":27664,"mix":[16858,7792,0,882,364,1030,528,210]}],"history":{"days":49,"from":"2026-10-09","to":"2026-12-02"},"backtest":{"days":25,"hours":600,"start":"2026-11-05","end":"2026-12-02","load":{"mae":990,"mape":3.6},"generation":{"mae":1000,"mape":3.6}},"issuedScore":null,"independent":{"model":"ridge","weather":true,"conditions":[[23.033,0.0,1.637],[22.867,0.0,1.487],[22.667,0.0,1.59],[22.5,0.0,1.653],[22.3,0.0,1.74],[22.1,0.0,1.767],[22.0,0.0,1.8],[22.3,13.333,1.637],[23.833,152.333,1.523],[25.567,355.333,1.76],[26.967,528.333,1.963],[27.667,645.0,2.747],[27.967,701.667,2.893],[28.1,685.667,3.073],[28.0,606.0,2.883],[27.467,464.0,2.813],[26.5,268.333,2.84],[25.0,82.333,2.807],[24.5,0.333,2.367],[24.267,0.0,1.87],[24.133,0.0,1.427],[24.0,0.0,1.327],[23.833,0.0,1.27],[23.633,0.0,1.29]],"history":{"days":43,"from":"2026-10-09","to":"2026-11-30"},"hours":[{"load":26296,"generation":26376,"mix":[16350,7708,0,952,282,589,301,194]},{"load":25503,"generation":25794,"mix":[16144,7680,0,915,254,510,100,191]},{"load":24879,"generation":25455,"mix":[15866,7657,0,959,232,544,6,191]},{"load":24521,"generation":25294,"mix":[15774,7640,0,937,210,542,0,191]},{"load":24391,"generation":25388,"mix":[15903,7560,0,964,207,563,0,191]},{"load":24605,"generation":25627,"mix":[15980,7499,0,1066,208,683,0,191]},{"load":25056,"generation":26020,"mix":[16219,7513,21,978,208,889,0,192]},{"load":26203,"generation":27126,"mix":[16283,7604,979,1030,180,858,0,192]},{"load":29375,"generation":30014,"mix":[16822,7590,3240,1126,156,886,0,194]},{"load":31272,"generation":31914,"mix":[16635,7506,5424,1149,157,842,0,201]},{"load":31785,"generation":33146,"mix":[16434,7488,6799,1179,183,821,37,205]},{"load":33129,"generation":34039,"mix":[16456,7399,7706,1371,168,718,12,209]},{"load":31976,"generation":33704,"mix":[15949,7390,7841,1471,162,684,1,206]},{"load":33176,"generation":33987,"mix":[16665,7466,7238,1508,178,716,12,204]},{"load":33343,"generation":33490,"mix":[17178,7621,5833,1539,201,849,67,202]},{"load":33109,"generation":33001,"mix":[18134,7725,3651,1515,321,826,627,202]},{"load":32769,"generation":32771,"mix":[19142,7801,1300,1556,479,838,1443,212]},{"load":32136,"generation":32172,"mix":[19518,7803,167,1545,488,892,1533,226]},{"load":31765,"generation":31766,"mix":[19603,7958,0,1354,497,825,1305,224]},{"load":31092,"generation":31098,"mix":[19640,7780,0,1221,427,757,1044,229]},{"load":30562,"generation":30577,"mix":[19476,7790,0,1097,385,760,832,237]},{"load":29850,"generation":29865,"mix":[18986,7767,0,1027,348,771,731,235]},{"load":28652,"generation":28675,"mix":[18177,7698,0,971,275,765,557,232]},{"load":27220,"generation":27248,"mix":[17095,7598,0,910,243,770,410,222]}],"evaluation":{"selected":"ridge","selection":{"start":"2026-10-24","end":"2026-11-12","days":14,"hours":336,"models":{"week":{"load":{"mae":2019,"mape":6.897},"generation":{"mae":2077,"mape":7.058},"solarMae":440,"windMae":1758},"analog":{"load":{"mae":1250,"mape":4.416},"generation":{"mae":1269,"mape":4.419},"solarMae":342,"windMae":1063},"ridge":{"load":{"mae":563,"mape":1.957},"generation":{"mae":617,"mape":2.099},"solarMae":238,"windMae":1342},"blend":{"load":{"mae":681,"mape":2.383},"generation":{"mae":734,"mape":2.528},"solarMae":261,"windMae":1106}}},"holdout":{"start":"2026-11-14","end":"2026-11-30","days":14,"hours":336,"models":{"week":{"load":{"mae":1084,"mape":3.896},"generation":{"mae":1089,"mape":3.804},"solarMae":656,"windMae":2125},"analog":{"load":{"mae":1072,"mape":4.082},"generation":{"mae":1079,"mape":3.977},"solarMae":256,"windMae":1158},"ridge":{"load":{"mae":576,"mape":2.107},"generation":{"mae":585,"mape":2.07},"solarMae":274,"windMae":1238},"blend":{"load":{"mae":666,"mape":2.529},"generation":{"mae":677,"mape":2.475},"solarMae":221,"windMae":1167}}}}},"issuedComparison":{"primary":null,"independent":null}};
 </script>
 <script>"use strict";
 window.AtlasForecast = (() => {
   const names={gas:"燃氣",coal:"燃煤",solar:"太陽光電",wind:"風力",hydro:"慣常水力",cogen:"汽電共生",storage:"儲能放電",other:"其他（含燃油）"};
   const colors={gas:"#b36643",coal:"#545e61",solar:"#b67f16",wind:"#35836c",hydro:"#4381aa",cogen:"#976369",storage:"#846ca4",other:"#8b8b78"};
   const api="https://raw.githubusercontent.com/minghanzhan-dot/taiwan-power-atlas/observations/forecast.json";
+  const modelNames={week:"上週同時段",analog:"氣象相似日",ridge:"氣象與日曆迴歸",blend:"迴歸與相似日各半"};
   const cacheKey="atlas-national-day-ahead-v1";
   let data=window.ATLAS_FORECAST_SEED, hour=null, scope="day", pending=null;
-  let checked=0, renderedDay="", unavailable=false, showHours=false, showMethod=false;
+  let checked=0, renderedDay="", unavailable=false, showHours=false, showMethod=false, showInputs=false, variant="independent";
   const nf=(value,precision=0)=>Number(value).toLocaleString("zh-TW",{minimumFractionDigits:precision,maximumFractionDigits:precision});
   const power=v=>nf(v/10,1), time=h=>String(h).padStart(2,"0")+":00";
   function tomorrow(){
     const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
     const date=new Date(today+"T12:00:00Z");date.setUTCDate(date.getUTCDate()+1);return date.toISOString().slice(0,10);
   }
+  function validRows(rows){
+    return Array.isArray(rows) && rows.length===24 && rows.every(r=>Number.isInteger(r?.load)&&r.load>0&&Number.isInteger(r.generation)&&r.generation>0&&
+      r.mix?.length===8&&r.mix.every(v=>Number.isInteger(v)&&v>=0)&&r.mix.reduce((a,b)=>a+b,0)===r.generation);
+  }
   function valid(d){
     return d?.version===1 && /^\d{4}-\d{2}-\d{2}$/.test(d.target) && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.issuedAt) &&
       d.fuels?.length===8 && new Set(d.fuels).size===8 && d.fuels.every(f=>Object.hasOwn(names,f)) &&
-      d.hours?.length===24 && d.hours.every(r=>Number.isInteger(r.load)&&r.load>0&&Number.isInteger(r.generation)&&r.generation>0&&
-        r.mix?.length===8&&r.mix.every(v=>Number.isInteger(v)&&v>=0)&&r.mix.reduce((a,b)=>a+b,0)===r.generation) &&
+      validRows(d.hours) && (!d.independent || (validRows(d.independent.hours)&&Object.hasOwn(modelNames,d.independent.model))) &&
       d.history?.days>=14 && (d.officialPeak===null || (Number.isFinite(d.officialPeak)&&d.officialPeak>0));
   }
   function accept(d){
-    if(!valid(d)||(valid(data)&&d.issuedAt<=data.issuedAt))return false;
+    if(!valid(d)||(valid(data)&&(d.issuedAt<data.issuedAt || (d.issuedAt===data.issuedAt && (data.independent||!d.independent)))))return false;
     if(data?.target!==d.target)hour=null;
     data=d;return true;
   }
@@ -1886,6 +1898,35 @@ window.AtlasForecast = (() => {
     await pending;
   }
   function tag(name,text,cls){return el(name,cls,text);}
+  function independentView(){return variant==="independent"&&Boolean(data.independent);}
+  function displayed(){return independentView()?data.independent.hours:data.hours;}
+  function peakIndex(rows){return rows.reduce((i,r,h)=>r.load>rows[i].load?h:i,0);}
+  function energy(rows,field){return nf(rows.reduce((s,r)=>s+r[field],0)/100000,2);}
+  function primaryName(){return data.officialPeak?"台電尖峰校準版":"相似日版（台電尖峰待公布）";}
+  function comparison(root){
+    if(!data.independent)return;
+    const section=tag("section",undefined,"fc-comparison");
+    section.append(tag("h3","兩組預測比較"));
+    const scroller=tag("div",undefined,"fc-table-scroll"),table=tag("table",undefined,"fc-table fc-compare");
+    const head=table.createTHead().insertRow(),body=table.createTBody();
+    for(const label of ["預測版本","最高小時平均（萬瓩）","尖峰時段","全日用電（億度）","全日發電（億度）"]){
+      const th=tag("th",label);th.scope="col";head.append(th);
+    }
+    for(const [label,rows] of [["地圖獨立預測",data.independent.hours],[primaryName(),data.hours]]){
+      const h=peakIndex(rows),tr=body.insertRow(),th=tag("th",label);th.scope="row";tr.append(th);
+      for(const v of [power(rows[h].load),time(h)+" 起",energy(rows,"load"),energy(rows,"generation")])tr.insertCell().textContent=v;
+    }
+    scroller.append(table);section.append(scroller);
+    section.append(tag("p",data.officialPeak?"台電另公布當日預估瞬時尖峰 "+power(data.officialPeak)+" 萬瓩。校準版用它調整地圖估計的曲線。":"本期尚待台電公布瞬時尖峰，兩版均採地圖估計。","fc-sub"));
+    const controls=tag("div",undefined,"fc-models");controls.setAttribute("role","group");controls.setAttribute("aria-label","選擇下方曲線及發電結構的預測版本");
+    for(const [key,label] of [["independent","地圖獨立預測"],["primary",primaryName()]]){
+      const button=tag("button",label);button.type="button";button.id="fcModel-"+key;
+      button.setAttribute("aria-pressed",String(key===variant));
+      button.onclick=()=>{if(key!==variant){variant=key;hour=null;paint();}};
+      controls.append(button);
+    }
+    section.append(controls);root.append(section);
+  }
   function source(title,url){
     const a=tag("a",title+" ↗");a.href=url;a.target="_blank";a.rel="noopener";return a;
   }
@@ -1930,16 +1971,22 @@ window.AtlasForecast = (() => {
     label.htmlFor="fcHour";const sel=tag("select");sel.id="fcHour";
     rows.forEach((_,h)=>sel.add(new Option(time(h),h)));sel.value=hour;
     const readout=tag("span",undefined,"fc-readout");readout.setAttribute("aria-live","polite");
+    const weatherLine=tag("p",undefined,"fc-sub");
+    const conditions=independentView()?data.independent.conditions:null;
     function pick(h){
       hour=h;sel.value=h;mark.setAttribute("x1",x(h));mark.setAttribute("x2",x(h));
       ["generation","load"].forEach((k,i)=>{circles[i].setAttribute("cx",x(h));circles[i].setAttribute("cy",y(rows[h][k]));});
       readout.textContent="負載 "+power(rows[h].load)+" 萬瓩　發電 "+power(rows[h].generation)+" 萬瓩";
+      if(conditions?.[h]){
+        const [t,s,w]=conditions[h];
+        weatherLine.textContent=time(h)+" 西部三個代表點的平均氣象預報　氣溫 "+nf(t,1)+" °C　短波輻射 "+nf(s)+" W/m²　80 公尺風速 "+nf(w,1)+" m/s";
+      }
       if(scope==="hour"&&q("fcMix"))mix();
     }
-    sel.onchange=()=>pick(Number(sel.value));control.append(label,sel,readout);parent.append(image,control);pick(hour);
+    sel.onchange=()=>pick(Number(sel.value));control.append(label,sel,readout);parent.append(image,control);if(conditions)parent.append(weatherLine);pick(hour);
   }
   function mix(){
-    const parent=q("fcMix"), totals=data.fuels.map((_,i)=>scope==="hour"?data.hours[hour].mix[i]:data.hours.reduce((sum,r)=>sum+r.mix[i],0));
+    const rows=displayed(),parent=q("fcMix"), totals=data.fuels.map((_,i)=>scope==="hour"?rows[hour].mix[i]:rows.reduce((sum,r)=>sum+r.mix[i],0));
     const total=totals.reduce((a,b)=>a+b,0);
     const list=tag("ul",undefined,"fc-bars");
     const ordered=data.fuels.map((key,i)=>({key,v:totals[i]})).sort((a,b)=>b.v-a.v);
@@ -1957,14 +2004,65 @@ window.AtlasForecast = (() => {
     const box=tag("div",undefined,"fc-table-scroll"),table=tag("table",undefined,"fc-table");
     const head=table.createTHead().insertRow(),body=table.createTBody();
     for(const h of ["時段起點","負載","發電合計",...data.fuels.map(f=>names[f])]){const th=tag("th",h);th.scope="col";head.append(th);}
-    data.hours.forEach((r,h)=>{
+    displayed().forEach((r,h)=>{
       const tr=body.insertRow(),th=tag("th",time(h));th.scope="row";tr.append(th);
       for(const v of [r.load,r.generation,...r.mix])tr.insertCell().textContent=power(v);
     });
     box.append(table);details.append(box);root.append(details);
   }
+  function parameterGuide(root){
+    const d=tag("details",undefined,"fc-details");d.open=showInputs;d.ontoggle=()=>{if(d.isConnected)showInputs=d.open;};
+    d.append(tag("summary","各國電網用哪些預測參數？台灣已採用哪些？"));
+    const guide=tag("dl",undefined,"fc-guide");
+    const entries=[
+      ["歷史負載、發電與日曆","美國新英格蘭與日本關西都參考近期用電與日別。地圖按台灣時間整理逐時負載及八類能源出力（MW），並依星期、政府辦公日曆及假期後首個工作日辨識需求差異。",
+       [["ISO New England 作業程序","https://www.iso-ne.com/rules_proceds/operating/sysop/out_sched/sop_outsch_0040_0010.pdf"],["關西電力送配電","https://www.kansai-td.co.jp/denkiyoho/reference/index.html"]]],
+      ["氣溫、濕度與冷房需求","法國 RTE 考慮季節性溫度敏感度，美國新英格蘭夏季參考溫濕指數。地圖已用逐時氣溫（°C）及高溫時的額外用電變化。台灣可從氣象署加收相對濕度（%）、露點（°C），以回測檢查能否改善悶熱日的估計。",
+       [["法國 RTE 日前預測","https://www.rte-france.com/getPDF?uuid=9ff09a95-7232-44db-86f4-28d622d09d9b"],["中央氣象署鄉鎮預報欄位","https://opendata.cwa.gov.tw/opendatadoc/Forecast/F-D0047-001_093.pdf"]]],
+      ["光電日射、雲量與可用容量","地圖已用短波輻射（W/m²）及歷史光電出力。美國加州電網列有水平面／模組面日射與面板溫度。澳洲 AEMO 另參考逆變器可用狀態與輸出上限。台灣下一步可按光電分布加權各地日射，並測試雲量（%）。",
+       [["加州 ISO 氣象量測欄位","https://www.caiso.com/documents/appendixq-eligibleintermittentresourcesprotocol-eirp-asof-sep9-2020.pdf"],["澳洲 AEMO 光電預測","https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/operational-forecasting/solar-and-wind-energy-forecasting/australian-solar-energy-forecasting-system"]]],
+      ["風電風速、風向與可用出力","地圖已用西部三個代表點的 80 公尺風速（m/s）及歷史風電出力。加州列出風速與風向（度），澳洲還參考可運轉風機、檢修及出力上限（MW）。台灣優先測試離岸風區的輪轂高度風速、風向與裝置容量權重。",
+       [["澳洲 AEMO 風電預測","https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/operational-forecasting/solar-and-wind-energy-forecasting/australian-wind-energy-forecasting-system"]]],
+      ["水力、儲能及可調度電源","地圖目前以各能源的歷史出力估算。水力可再接水位、有效蓄水量及入流量。儲能須區別最大出力（MW）與當時可放電量（MWh）。一般機組可再比對日前已知的可用容量或檢修計畫。這些資料目前列為候選。",
+       [["加拿大魁北克水文量測","https://www.hydroquebec.com/documents-data/open-data/hydrometeorological-data/"],["水利署水庫水情","https://data.gov.tw/dataset/45501"],["加州 ISO 儲能電量","https://www.caiso.com/documents/2023-special-report-on-battery-storage-jul-16-2024.pdf"]]],
+      ["表後發電與需量反應","英國 NESO 須估計配電端的風電、光電。法國 RTE 也納入可預期的用戶降載。台灣若取得日前可知的表後光電出力與降載量（MW），可檢驗它們對系統負載的影響。估計時須核對統計範圍，避免重複扣除。",
+       [["英國 NESO 需求預測","https://www.neso.energy/what-we-do/systems-operations/what-does-electricity-national-control-centre-do"]]]
+    ];
+    for(const [title,description,refs] of entries){
+      guide.append(tag("dt",title));const body=tag("dd",description),links=tag("div",undefined,"change-sources");
+      for(const [title,url] of refs)links.append(source(title,url));
+      body.append(links);guide.append(body);
+    }
+    d.append(guide);root.append(d);
+  }
+  function evaluation(panel,ind){
+    const ev=ind.evaluation;
+    if(!ev){panel.append(tag("p","本期可用資料尚未產生四個方法的完整比較，暫採相似日法。"));return;}
+    const early=ev.selection,late=ev.holdout;
+    panel.append(tag("p","先用 "+early.start+" 至 "+early.end+" 的 "+early.days+" 個完整日，依逐時負載及發電合計的平均絕對百分比誤差等權選模，選出「"+modelNames[ev.selected]+"」。"));
+    panel.append(tag("p","下表為選模後保留的 "+late.start+" 至 "+late.end+"，共 "+late.days+" 天、"+late.hours+" 小時。四個方法比較完全相同的時段。百分比愈低，逐時估計愈接近實績。風、光以平均絕對誤差比較，涵蓋全天。"));
+    const box=tag("div",undefined,"fc-table-scroll"),table=tag("table",undefined,"fc-table fc-compare"),head=table.createTHead().insertRow(),body=table.createTBody();
+    for(const label of ["方法","負載 MAPE","發電合計 MAPE","光電誤差（MW）","風電誤差（MW）"]){const th=tag("th",label);th.scope="col";head.append(th);}
+    for(const [key,name] of Object.entries(modelNames)){
+      const m=late.models[key],row=body.insertRow(),th=tag("th",name);th.scope="row";row.append(th);
+      for(const s of [nf(m.load.mape,2)+"%",nf(m.generation.mape,2)+"%",nf(m.solarMae),nf(m.windMae)])row.insertCell().textContent=s;
+    }
+    box.append(table);panel.append(box);
+    panel.append(tag("p","每個回測日只訓練到前兩天。氣象採同一版 GFS 預報，於目標日前兩天台灣時間 20:00 起算，模擬前一天早上 08:00 可用的資訊。歷次氣象或實績不全的日期略過。正式發布會採產製時可取得的天氣更新。"));
+    const issued=data.issuedComparison;
+    if(issued?.independent && issued?.primary){
+      const a=issued.primary,b=issued.independent;
+      panel.append(tag("p","實際發布後的雙版本比較已有 "+b.days+" 天（"+b.start+" 至 "+b.end+"），地圖獨立預測的負載／發電 MAPE 為 "+nf(b.load.mape,1)+"%／"+nf(b.generation.mape,1)+"%，尖峰校準版為 "+nf(a.load.mape,1)+"%／"+nf(a.generation.mape,1)+"%。"));
+    }else panel.append(tag("p","從首份雙版本預測開始，每日留存前一天最後發布的數字。取得完整實績後再列兩版誤差。"));
+  }
   function method(root){
     const d=tag("details",undefined,"fc-details");d.open=showMethod;d.ontoggle=()=>{if(d.isConnected)showMethod=d.open;};d.append(tag("summary","預測方法、誤差與資料來源"));
+    if(independentView()){
+      const ind=data.independent;
+      d.append(tag("p","本次獨立預測採「"+modelNames[ind.model]+"」。迴歸法針對每天 24 個時段分別估算，用工作日、假期後首個工作日、近期趨勢、氣溫、短波輻射與風速估算負載及各能源發電。相似日法以近期、日別與天氣相似程度加權，混合法將兩者等權平均。獨立模型只從歷史電力實績與預報當下可得的氣象、日曆取值。"));
+      if(ind.history)d.append(tag("p","本次採用 "+ind.history.from+" 至 "+ind.history.to+" 的 "+ind.history.days+" 個完整日。各時段至少有 5 筆十分鐘觀測。"+(ind.weather?" 氣象採北、中、南三處西部代表點的 GFS 平均。":" 本次採歷史用電與發電曲線。")));
+      evaluation(d,ind);
+    }else{
     const training=data.history;
     d.append(tag("p","負載依工作日別、氣溫與近期逐時曲線加權；有台電隔日瞬時尖峰預估時，再依歷史「最大小時平均／十分鐘尖峰」比例校準。發電合計按同時段發電與負載的歷史比例估算。風力、光電另參考相似風速及日照條件，其餘能源依歷史結構分配。"));
     d.append(tag("p","本次比對 "+training.from+" 至 "+training.to+" 的 "+training.days+" 個完整日。各小時至少有 5 筆十分鐘觀測。"+
@@ -1977,10 +2075,11 @@ window.AtlasForecast = (() => {
     if(data.issuedScore){
       const x=data.issuedScore;d.append(tag("p","逐日留存的日前預測對照實績，共 "+x.days+" 天、"+x.hours+" 小時。負載平均絕對誤差 "+power(x.load.mae)+" 萬瓩，發電合計 "+power(x.generation.mae)+" 萬瓩。"));
     }else d.append(tag("p","每天保留前一天最後產製的隔日預測，取得整日實績後另列這些預測的誤差。"));
+    }
     const links=tag("div",undefined,"change-sources");
     for(const [title,url] of [["台電未來一週供需","https://data.gov.tw/dataset/33462"],["台電系統負載","https://data.gov.tw/dataset/162595"],
       ["台電各能源發電","https://data.gov.tw/dataset/8931"],["台電公開觀測歷史存檔","https://github.com/ai-cooperation/taipower-data"],
-      ["Open-Meteo 天氣預報","https://open-meteo.com/"],["Open-Meteo 歷次預報","https://open-meteo.com/en/docs/previous-runs-api"],["政府辦公日曆","https://data.gov.tw/dataset/14718"]])links.append(source(title,url));
+      ["Open-Meteo 天氣預報","https://open-meteo.com/"],["Open-Meteo 歷次預報","https://open-meteo.com/en/docs/previous-runs-api"],["GFS 單次起報預報","https://open-meteo.com/en/docs/single-runs-api"],["政府辦公日曆","https://data.gov.tw/dataset/14718"]])links.append(source(title,url));
     d.append(links);root.append(d);
   }
   function paint(){
@@ -1995,15 +2094,18 @@ window.AtlasForecast = (() => {
     const stamp=tag("div",undefined,"fc-stamp");stamp.append(tag("span","產製於 "+data.issuedAt.replace("T"," ")+(unavailable?" · 顯示已留存版本":"")));
     const reload=tag("button","重新讀取","report-more");reload.id="fcRefresh";reload.type="button";reload.onclick=()=>refresh(true);stamp.append(reload);root.append(stamp);
     if(stale)root.append(tag("p",renderedDay+" 的隔日預測尚待更新，下方保留 "+data.target+" 的已發布預測。","fc-warning"));
-    const rows=data.hours,peakHour=rows.reduce((i,r,h)=>r.load>rows[i].load?h:i,0);
+    comparison(root);
+    const rows=displayed(),peakHour=peakIndex(rows);
     if(hour===null)hour=peakHour;
     const metrics=tag("div",undefined,"fc-metrics");
-    metrics.append(metric("台電預估瞬時尖峰負載",data.officialPeak?nf(data.officialPeak/10,1):"待公布",data.officialPeak?"萬瓩":"",
-      data.officialPeak?"台電一週供需預測":"逐時曲線採歷史模型"),metric("最高小時平均負載",power(rows[peakHour].load),"萬瓩",time(peakHour)+" 起的一小時"),
-      metric("預估全日用電量",nf(rows.reduce((s,r)=>s+r.load,0)/100000,2),"億度","24 小時負載合計"),
-      metric("預估全日發電量",nf(rows.reduce((s,r)=>s+r.generation,0)/100000,2),"億度","含抽蓄發電及電池放電"));
+    const trough=rows.reduce((i,r,h)=>r.load<rows[i].load?h:i,0);
+    const first=independentView()?metric("最低小時平均負載",power(rows[trough].load),"萬瓩",time(trough)+" 起的一小時"):
+      metric("台電預估瞬時尖峰負載",data.officialPeak?power(data.officialPeak):"待公布",data.officialPeak?"萬瓩":"",data.officialPeak?"台電一週供需預測":"逐時曲線採歷史模型");
+    metrics.append(first,metric("最高小時平均負載",power(rows[peakHour].load),"萬瓩",time(peakHour)+" 起的一小時"),
+      metric("預估全日用電量",energy(rows,"load"),"億度","24 小時負載合計"),
+      metric("預估全日發電量",energy(rows,"generation"),"億度","含抽蓄發電及電池放電"));
     root.append(metrics);
-    const curves=tag("section",undefined,"fc-section");curves.append(tag("h3","逐時負載與發電"),tag("p","每小時平均功率（萬瓩）","fc-sub"));
+    const curves=tag("section",undefined,"fc-section");curves.append(tag("h3","逐時負載與發電"),tag("p",(independentView()?"地圖獨立預測 · "+modelNames[data.independent.model]:primaryName())+" · 每小時平均功率（萬瓩）","fc-sub"));
     const legend=tag("div",undefined,"fc-legend");legend.append(tag("span","預測負載","fc-load"),tag("span","預測發電","fc-gen"));curves.append(legend);chart(curves,rows);root.append(curves);
     const panel=tag("section",undefined,"fc-section"),header=tag("div",undefined,"fc-mix-head");
     header.append(tag("h3","預測發電結構"));const select=tag("select");select.id="fcScope";select.setAttribute("aria-label","發電結構時段");
@@ -2011,7 +2113,7 @@ window.AtlasForecast = (() => {
     select.onchange=()=>{scope=select.value;mix();};header.append(select);panel.append(header);
     const output=tag("div");output.id="fcMix";panel.append(output);root.append(panel);mix();
     root.append(tag("p","發電合計包含儲能放電。充電與抽水、資料涵蓋範圍及觀測時間差，都可能使發電合計與系統負載不同。逐時數值及能源組合為地圖模型估計。","report-note"));
-    hourlyTable(root);method(root);
+    hourlyTable(root);method(root);parameterGuide(root);
     if(active)q(active)?.focus({preventScroll:true});
   }
   document.addEventListener("visibilitychange",()=>refresh());
